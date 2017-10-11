@@ -2,7 +2,7 @@
 
 Simput provides a SimpleMouse class, accessible through Input.Mouse. SimpleMouse contains methods to check for button states, constrain the cursor to the window, use a virtual cursor, and get the cursor position coordinates.
 
-### Buttons
+### Mouse Buttons
 
 To check for the state of a Button use the **Is** and **Was** methods.
 
@@ -20,7 +20,7 @@ var cursorX = Input.Mouse.X;
 var cursorY = Input.Mouse.Y;
 ```
 
-#### Cursor Locking
+##### Cursor Locking
 
 The cursor can be locked so that it always remains in the center of the GameWindow as long as the window is in Focus.
 
@@ -28,15 +28,15 @@ The cursor can be locked so that it always remains in the center of the GameWind
 Input.Mouse.LockMouseToWindow = true;
 ```
 
-#### Virtual Cursor
+##### Virtual Cursor
 
-Cursor locking uses a virtual cursor to move about while it keeps the actual cursor steady in the center of the window. The virtual cursor can also be turned on separately to contain the cursor within the window, but allow the real cursor to move freely in and out of the window.
+Cursor *locking* uses a virtual cursor to move about while it keeps the actual cursor steady in the center of the window. The *virtual cursor* can be turned on separately in order to contain the cursor within the window, but allow the real cursor to move freely in and out of the window.
 
 ```csharp
 Input.Mouse.UseVirtualCursor = true;
 ```
 
-
+*When Cursor Locking and Virtual Cursor are both enabled the effect is just Cursor Locking.*
 
 
 

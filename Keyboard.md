@@ -6,10 +6,14 @@ Simput provides a SimpleKeyboard class, accessible through `Input.Keyboard`. Sim
 
 To check for the state of a Key use the **Is** and **Was** methods. 
 
-* WasKeyPressed(Keys key);
-* WasKeyReleased(Keys key);
-* IsKeyDown(Keys key);
-* IsKeyUp(Keys key);
+**Is** methods determine the state of a key currently.
+
+**Was** methods determine if the state of a key changed this frame.
+
+* `WasKeyPressed(Keys key);`
+* `WasKeyReleased(Keys key);`
+* `IsKeyDown(Keys key);`
+* `IsKeyUp(Keys key);`
 
 ### Character Input (*Windows/Linux Only*)
 
